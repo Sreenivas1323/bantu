@@ -1,5 +1,23 @@
 [
   {
+    "id": "0.101.0",
+    "title": "Multi-repo workspaces",
+    "url": "https://www.conductor.build/changelog/0.101.0-multi-repo-workspaces",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "0.100.0",
+    "title": "Artifact Publishing and Commenting",
+    "url": "https://www.conductor.build/changelog/0.100.0-artifact-publishing-and-commenting",
+    "date": "2026-11-24"
+  },
+  {
+    "id": "0.99.0",
+    "title": "Auto-resume for Claude Code and Codex",
+    "url": "https://www.conductor.build/changelog/0.99.0-auto-resume-for-claude-code-and-codex",
+    "date": "2026-11-23"
+  },
+  {
     "id": "0.98.0",
     "title": "See where your usage goes",
     "url": "https://www.conductor.build/changelog/0.98.0-see-where-your-usage-goes",
