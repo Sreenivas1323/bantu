@@ -1,5 +1,23 @@
 [
   {
+    "id": "0.104.0",
+    "title": "Free Muse Ember through Conductor",
+    "url": "https://www.conductor.build/changelog/0.104.0-free-muse-ember-through-conductor",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "0.103.0",
+    "title": "Antigravity in Conductor",
+    "url": "https://www.conductor.build/changelog/0.103.0-antigravity-in-conductor",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "0.102.0",
+    "title": "Muse Code in Conductor",
+    "url": "https://www.conductor.build/changelog/0.102.0-muse-code-in-conductor",
+    "date": "2026-12-01"
+  },
+  {
     "id": "0.101.0",
     "title": "Multi-repo workspaces",
     "url": "https://www.conductor.build/changelog/0.101.0-multi-repo-workspaces",

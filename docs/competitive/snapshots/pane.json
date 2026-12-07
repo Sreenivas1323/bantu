@@ -1,5 +1,83 @@
 [
   {
+    "id": "v2.4.276",
+    "title": "2.4.276",
+    "url": "https://github.com/greenfield-inc/Pane/releases/tag/v2.4.276",
+    "date": "2026-12-06"
+  },
+  {
+    "id": "v2.4.275",
+    "title": "2.4.275",
+    "url": "https://github.com/greenfield-inc/Pane/releases/tag/v2.4.275",
+    "date": "2026-12-05"
+  },
+  {
+    "id": "v2.4.274",
+    "title": "2.4.274",
+    "url": "https://github.com/greenfield-inc/Pane/releases/tag/v2.4.274",
+    "date": "2026-12-05"
+  },
+  {
+    "id": "v2.4.273",
+    "title": "2.4.273",
+    "url": "https://github.com/greenfield-inc/Pane/releases/tag/v2.4.273",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "v2.4.272",
+    "title": "2.4.272",
+    "url": "https://github.com/greenfield-inc/Pane/releases/tag/v2.4.272",
+    "date": "2026-12-04"
+  },
+  {
+    "id": "v2.4.271",
+    "title": "2.4.271",
+    "url": "https://github.com/greenfield-inc/Pane/releases/tag/v2.4.271",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "v2.4.270",
+    "title": "2.4.270",
+    "url": "https://github.com/greenfield-inc/Pane/releases/tag/v2.4.270",
+    "date": "2026-12-03"
+  },
+  {
+    "id": "v2.4.269",
+    "title": "2.4.269",
+    "url": "https://github.com/greenfield-inc/Pane/releases/tag/v2.4.269",
+    "date": "2026-12-02"
+  },
+  {
+    "id": "v2.4.268",
+    "title": "2.4.268",
+    "url": "https://github.com/greenfield-inc/Pane/releases/tag/v2.4.268",
+    "date": "2026-12-01"
+  },
+  {
+    "id": "v2.4.267",
+    "title": "2.4.267",
+    "url": "https://github.com/greenfield-inc/Pane/releases/tag/v2.4.267",
+    "date": "2026-12-01"
+  },
+  {
+    "id": "v2.4.266",
+    "title": "2.4.266",
+    "url": "https://github.com/greenfield-inc/Pane/releases/tag/v2.4.266",
+    "date": "2026-12-01"
+  },
+  {
+    "id": "qa-assets-2",
+    "title": "QA evidence assets 2",
+    "url": "https://github.com/greenfield-inc/Pane/releases/tag/qa-assets-2",
+    "date": "2026-12-01"
+  },
+  {
+    "id": "android-latest",
+    "title": "Pane for Android",
+    "url": "https://github.com/greenfield-inc/Pane/releases/tag/android-latest",
+    "date": "2026-12-01"
+  },
+  {
     "id": "v2.4.265",
     "title": "2.4.265",
     "url": "https://github.com/greenfield-inc/Pane/releases/tag/v2.4.265",
@@ -289,7 +367,7 @@
   },
   {
     "id": "pr-assets-3",
-    "title": "PR assets 3",
+    "title": "PR assets 3 (full, archive)",
     "url": "https://github.com/greenfield-inc/Pane/releases/tag/pr-assets-3",
     "date": "2026-11-13"
   },
@@ -1363,7 +1441,7 @@
   },
   {
     "id": "pr-assets",
-    "title": "PR Assets",
+    "title": "PR Assets (full, archive)",
     "url": "https://github.com/greenfield-inc/Pane/releases/tag/pr-assets",
     "date": "2026-07-22"
   },
@@ -1405,7 +1483,7 @@
   },
   {
     "id": "qa-assets",
-    "title": "QA evidence assets",
+    "title": "QA evidence assets (full, archive)",
     "url": "https://github.com/greenfield-inc/Pane/releases/tag/qa-assets",
     "date": "2026-07-14"
   },
