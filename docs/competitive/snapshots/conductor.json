@@ -1,8 +1,14 @@
 [
   {
+    "id": "0.105.0",
+    "title": "GPT-6.3 Astra",
+    "url": "https://www.conductor.build/changelog/0.105.0-gpt-6-3-astra",
+    "date": "2026-12-11"
+  },
+  {
     "id": "0.104.0",
-    "title": "Free Muse Ember through Conductor",
-    "url": "https://www.conductor.build/changelog/0.104.0-free-muse-ember-through-conductor",
+    "title": "Free Muse Ember 1.1 through Conductor",
+    "url": "https://www.conductor.build/changelog/0.104.0-free-muse-ember-1-1-through-conductor",
     "date": "2026-12-04"
   },
   {
